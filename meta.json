@@ -1,0 +1,113 @@
+{
+ "id": "w314",
+ "repo": "saigotakamorishokan-okubotoshimichiate",
+ "repository": "https://github.com/boku-kai/saigotakamorishokan-okubotoshimichiate",
+ "title": "西郷隆盛書簡 大久保利通宛",
+ "writer": "西郷隆盛",
+ "script": "行書・草書",
+ "era": "幕末・明治",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/8737512",
+   "title": "西郷隆盛書簡　大久保利通宛",
+   "year": 1868,
+   "source": "https://dl.ndl.go.jp/pid/8737512",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/8737512/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/8737512/images/001.jpg",
+     "thumb": "ndl/8737512/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/8737512/R0000001",
+     "width": 3032,
+     "height": 2048,
+     "rect": [
+      1200,
+      230,
+      570,
+      1530
+     ]
+    },
+    {
+     "file": "ndl/8737512/images/003.jpg",
+     "thumb": "ndl/8737512/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/8737512/R0000003",
+     "width": 3032,
+     "height": 2048,
+     "rect": [
+      0,
+      455,
+      3032,
+      1060
+     ]
+    },
+    {
+     "file": "ndl/8737512/images/004.jpg",
+     "thumb": "ndl/8737512/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/8737512/R0000004",
+     "width": 3032,
+     "height": 2048,
+     "rect": [
+      0,
+      455,
+      3032,
+      1060
+     ]
+    },
+    {
+     "file": "ndl/8737512/images/005.jpg",
+     "thumb": "ndl/8737512/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/8737512/R0000005",
+     "width": 3032,
+     "height": 2048,
+     "rect": [
+      0,
+      455,
+      3032,
+      1060
+     ]
+    },
+    {
+     "file": "ndl/8737512/images/006.jpg",
+     "thumb": "ndl/8737512/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/8737512/R0000006",
+     "width": 3032,
+     "height": 2048,
+     "rect": [
+      0,
+      455,
+      3032,
+      1060
+     ]
+    },
+    {
+     "file": "ndl/8737512/images/007.jpg",
+     "thumb": "ndl/8737512/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/8737512/R0000007",
+     "width": 3032,
+     "height": 2048,
+     "rect": [
+      140,
+      465,
+      2892,
+      1045
+     ]
+    }
+   ]
+  }
+ ]
+}
